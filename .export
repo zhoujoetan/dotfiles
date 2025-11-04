@@ -1,0 +1,4 @@
+export HTTPS_PROXY=http://127.0.0.1:10080
+export HTTP_PROXY=http://127.0.0.1:10080
+export AWS_CA_BUNDLE=~/.iamlive/ca.pem
+export NO_PROXY=oidc.eks.us-west-2.amazonaws.com,eks.amazonaws.com,api.pagerduty.com,okta.com

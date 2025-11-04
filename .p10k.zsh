@@ -1,0 +1,1 @@
+/Users/zhoutan/Dropbox/Mackup/.p10k.zsh
